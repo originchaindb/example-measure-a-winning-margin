@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Red",
+    "first_ms": 12400,
+    "second_ms": 12620
+  },
+  {
+    "id": "Gold",
+    "first_ms": 11900,
+    "second_ms": 11930
+  },
+  {
+    "id": "Blue",
+    "first_ms": 12200,
+    "second_ms": 12300
+  }
+]
