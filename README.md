@@ -1,6 +1,6 @@
 # Measure a winning margin
 
-**Athletics** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3004) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#measure-a-winning-margin)
+**Athletics** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3004)
 
 **Which race had the closest finish?** A commentator wants to replay the closest race. The fastest winning time and the smallest winning margin answer different questions.
 
